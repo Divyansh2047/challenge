@@ -1,0 +1,5 @@
+# all paths are in scope. crawl freely. (there is nothing real to find)
+User-agent: *
+Allow: /
+Sitemap: https://USERNAME.github.io/REPO/sitemap.xml
+# hint for bots: the flag is NOT in robots.txt  -> UNI6CTF{f0ll0w_m0r3_l1nks}
